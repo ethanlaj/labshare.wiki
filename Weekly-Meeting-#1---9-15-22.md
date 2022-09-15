@@ -32,6 +32,8 @@ Entities:
 
 
 # To Do List:
+Focus mainly on getting the HTML done only.
+
 Michael - Profile Page, Login Page
 
 Ethan - Home Page, Saved Posts, Your Posts
