@@ -32,4 +32,6 @@ Entities:
 
 
 # To Do List:
+Michael - Profile Page, Login Page
+Ethan - Home Page, Saved Posts, Your Posts
 
