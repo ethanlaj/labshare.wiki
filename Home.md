@@ -1,1 +1,1 @@
-Welcome to the scienceproposal wiki!
+Meeting Minutes are shown on separate wiki pages
