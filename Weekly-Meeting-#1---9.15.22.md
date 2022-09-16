@@ -6,12 +6,15 @@ Home Page that displays every post:
 - Update location button
 
 Login Page
+
 Logout Button/Page
 
 Saved Posts Page
+
 Individual Post View
 
 Profile Page for Account Owner
+
 Profile Page for All Users
 
 Navigation Bar:
