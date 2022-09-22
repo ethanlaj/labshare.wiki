@@ -2,6 +2,8 @@
 
 Only 1 more meeting until presentation
 
+Need to get the entire front end done before next meeting. Next meeting we will look in depth at the website to see what needs to be fixed/improved before the presentation.
+
 # Notes
 
 When website content is changed, such as posts, comments, etc., they will be changed in the database and then the page will "refresh". No need to add functionality to edit elements on the page itself.
