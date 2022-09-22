@@ -6,7 +6,7 @@ Need to get the entire front end done before next meeting. Next meeting we will 
 
 # Style
 
-![Link to styles](https://drive.google.com/drive/folders/1zSArUUNKxWVfWmlbKiJ2FN0I76pra4gf?usp=sharing)
+[Link to styles](https://drive.google.com/drive/folders/1zSArUUNKxWVfWmlbKiJ2FN0I76pra4gf?usp=sharing)
 
 
 # Notes
