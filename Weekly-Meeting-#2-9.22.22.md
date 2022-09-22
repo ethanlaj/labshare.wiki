@@ -2,5 +2,12 @@
 
 Only 1 more meeting until presentation
 
-# Notes:
+# Notes
+
+When website content is changed, such as posts, comments, etc., they will be changed in the database and then the page will "refresh".
+
+
+# To Do List:
+
+All the items we need to do by the next meeting are in the project board.
 
