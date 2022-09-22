@@ -4,7 +4,7 @@ Only 1 more meeting until presentation
 
 # Notes
 
-When website content is changed, such as posts, comments, etc., they will be changed in the database and then the page will "refresh".
+When website content is changed, such as posts, comments, etc., they will be changed in the database and then the page will "refresh". No need to add functionality to edit elements on the page itself.
 
 
 # To Do List:
