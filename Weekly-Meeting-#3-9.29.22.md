@@ -5,7 +5,7 @@
 - Change password form
 - **Test the website!!**
 
-## Javascript
+### Javascript
 - Edit all JS to be strict mode
 - Document every function
 - Ensure there is no events or javascript inside of an html file
@@ -14,7 +14,7 @@
   - Look at posts.js for example
 - Ensure ; are where they need to be
 
-## Style (CSS)
+### Style (CSS)
 - Ensure there are no styles in the HTML file (all must be external)
 - Edit profile forms
   - Labels should be right on top of the fields
