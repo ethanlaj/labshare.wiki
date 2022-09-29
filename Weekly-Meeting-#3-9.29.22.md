@@ -8,7 +8,9 @@
 - Edit all JS to be strict mode
 - Document every function
 - Ensure there is no events or javascript inside of an html file
-- All JS should be turned into the self calling notation: Example: (function () { // code here })();
+- All JS should be turned into the self calling notation
+  - Example: (function () { // code here })();
+  - Look at posts.js for example
 - Ensure ; are where they need to be
 
 ## Style (CSS)
