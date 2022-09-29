@@ -3,7 +3,7 @@
 - Get a home page built
 - Create + style a logout page (Michael)
 - Change password form
-**- Test the website!!**
+- **Test the website!!**
 
 ## Javascript
 - Edit all JS to be strict mode
