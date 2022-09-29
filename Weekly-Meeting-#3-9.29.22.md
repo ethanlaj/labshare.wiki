@@ -24,7 +24,7 @@
 - Every page needs to be looked at thoroughly.
 - All pages need to be accessible from another page.
   - Example: Pressing the login button directs user to create profile page.
-- For every page (excluding login/logout), the navbar and notification sidebar needs to be tested
+- For every page (excluding login/logout/register), the navbar and notification sidebar needs to be tested
   - Open the developer tools -> console
   - Click the notification buttons. Output should appear in the console
   - Type in a search. Output should appear in the console.
