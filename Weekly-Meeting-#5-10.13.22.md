@@ -7,7 +7,7 @@ We will also need to create a change password form and add an update location bu
 Password storing - Figure out how to hash with salt
 
 ## SQL Queries to create tables:
-``
+`
 CREATE TABLE posts (
     post_id int AUTO_INCREMENT,
     creationDate Date NOT NULL,
@@ -62,5 +62,6 @@ CREATE TABLE notifications (
     inactive bit NOT NULL DEFAULT 0,
     PRIMARY KEY (notification_id),
     FOREIGN KEY (user_id) REFERENCES users(user_id),
+    FOREIGN KEY (post_id) REFERENCES posts(post_id),
     FOREIGN KEY (comment_id) REFERENCES comments(comment_id)
-)``
+)`
