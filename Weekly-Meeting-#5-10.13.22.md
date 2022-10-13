@@ -3,3 +3,5 @@ We created a free database hosted by ClearDB where so that we can start to creat
 This week, we will be cleaning up our HTML code to ensure it passes validation and uses semantic tags where possible.
 
 We will also need to create a change password form and add an update location button on the home page
+
+Password storing - Figure out how to hash with salt
