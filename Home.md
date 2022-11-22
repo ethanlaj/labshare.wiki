@@ -1,5 +1,7 @@
 Meeting Minutes are shown on separate wiki pages
 
+[11.22.22](https://github.com/ethanlaj/scienceproposal/wiki/Weekly-Meeting-%2310-11.22.22)
+
 [11.17.22](https://github.com/ethanlaj/scienceproposal/wiki/Weekly-Meeting-%239-11.17.22)
 
 [11.3.22](https://github.com/ethanlaj/scienceproposal/wiki/Weekly-Meeting-%238-11.03.22)
