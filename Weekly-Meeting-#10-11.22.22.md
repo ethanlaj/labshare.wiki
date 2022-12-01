@@ -1,1 +1,1 @@
-Today's meeting, Michael and Ethan are going to fix the profile api so that we can add the id parameter to pull up the correct profile for a user. We will also be working on getting the login page finished. We will be working from Michael's computer
+Today's meeting, we are going to fix the profile api so that we can add the id parameter to pull up the correct profile for a user. We will also be working on getting the login page finished. We will be working from Michael's computer
