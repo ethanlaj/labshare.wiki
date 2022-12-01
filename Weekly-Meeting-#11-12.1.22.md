@@ -1,0 +1,1 @@
+For today's meeting, our primary goal is to ensure every view is fetching profile pictures from the google cloud bucket and to add functionality for the editpictures.php view to upload user inputted images to google cloud.
