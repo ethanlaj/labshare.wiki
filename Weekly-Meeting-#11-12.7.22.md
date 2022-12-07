@@ -1,0 +1,1 @@
+For today's meeting, we will be working on enhancing the register and login pages and creating the account settings pages. We will also be preparing for the final presentation occurring on Friday.
